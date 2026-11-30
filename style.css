@@ -101,3 +101,20 @@ footer a { margin: 0 8px; }
 .app h3 { margin: 0; font-size: 1.05rem; }
 .app p { margin: 2px 0 6px; color: var(--sub); font-size: .85rem; }
 .app .links a { margin-right: 12px; font-size: .9rem; }
+/* キャッチ文を語の途中で折り返さない（<wbr> の所と、句読点のあとでだけ折り返す） */
+header .catch.phrase { word-break: keep-all; overflow-wrap: anywhere; }
+/* まだ App Store に出ていないアプリの印（index.html の「準備中のアプリ」） */
+.badge {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--sub);
+  font-size: .72rem;
+  font-weight: bold;
+  line-height: 1.7;
+  vertical-align: 2px;
+  white-space: nowrap;
+}
